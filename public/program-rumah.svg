@@ -1,0 +1,19 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DDD6FE"/>
+      <stop offset="0.55" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="900" cy="170" r="64" fill="#FDE68A"/>
+  <path d="M120 730C260 620 412 570 600 570C788 570 940 620 1080 730V900H120V730Z" fill="#111827" fill-opacity="0.8"/>
+  <path d="M420 590L600 430L780 590V790H420V590Z" fill="#F8FAFC"/>
+  <path d="M470 590L600 470L730 590V790H470V590Z" fill="#E2E8F0"/>
+  <rect x="545" y="650" width="110" height="140" rx="14" fill="#7C3AED"/>
+  <rect x="505" y="620" width="64" height="64" rx="12" fill="#C4B5FD"/>
+  <rect x="631" y="620" width="64" height="64" rx="12" fill="#C4B5FD"/>
+  <path d="M540 430H660L690 460H510L540 430Z" fill="#F43F5E"/>
+  <path d="M465 800C505 764 550 748 600 748C650 748 695 764 735 800H465Z" fill="#020617" fill-opacity="0.6"/>
+</svg>

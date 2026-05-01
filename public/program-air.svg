@@ -1,0 +1,21 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BAE6FD"/>
+      <stop offset="0.5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="940" cy="150" r="58" fill="#FACC15"/>
+  <path d="M180 690C260 610 380 560 520 560C665 560 790 612 890 692L840 900H230L180 690Z" fill="#111827" fill-opacity="0.82"/>
+  <rect x="508" y="380" width="184" height="286" rx="24" fill="#1F2937"/>
+  <path d="M555 380H645L662 428H538L555 380Z" fill="#9CA3AF"/>
+  <path d="M540 430H660L678 520H522L540 430Z" fill="#374151"/>
+  <path d="M570 520C570 492 590 476 600 455C610 476 630 492 630 520C630 548 617 570 600 570C583 570 570 548 570 520Z" fill="#38BDF8"/>
+  <path d="M496 595C540 614 571 628 600 628C629 628 660 614 704 595" stroke="#67E8F9" stroke-width="12" stroke-linecap="round"/>
+  <path d="M462 620C498 648 531 666 600 666C669 666 702 648 738 620" stroke="#22D3EE" stroke-width="8" stroke-linecap="round"/>
+  <path d="M305 710H430V900H275L305 710Z" fill="#0F172A" fill-opacity="0.75"/>
+  <path d="M770 710H895L925 900H740L770 710Z" fill="#0F172A" fill-opacity="0.75"/>
+  <path d="M220 900C280 842 338 814 401 814C467 814 525 845 600 845C675 845 733 814 799 814C862 814 920 842 980 900H220Z" fill="#082F49" fill-opacity="0.55"/>
+</svg>

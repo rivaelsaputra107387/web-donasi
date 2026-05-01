@@ -1,0 +1,27 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="0.45" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="book" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="955" cy="160" r="68" fill="#F59E0B" fill-opacity="0.9"/>
+  <rect x="170" y="510" width="280" height="250" rx="22" fill="#111827" fill-opacity="0.92"/>
+  <rect x="210" y="560" width="200" height="28" rx="14" fill="url(#book)"/>
+  <rect x="188" y="605" width="240" height="30" rx="15" fill="url(#book)"/>
+  <rect x="230" y="648" width="176" height="24" rx="12" fill="url(#book)"/>
+  <circle cx="320" cy="470" r="56" fill="#EF4444"/>
+  <path d="M280 470C300 430 342 420 360 470C352 505 320 520 280 470Z" fill="#FCA5A5"/>
+  <rect x="710" y="580" width="230" height="210" rx="18" fill="#0F172A" fill-opacity="0.7"/>
+  <rect x="740" y="610" width="170" height="36" rx="10" fill="#F97316"/>
+  <rect x="740" y="660" width="170" height="36" rx="10" fill="#FACC15"/>
+  <rect x="740" y="710" width="170" height="36" rx="10" fill="#FB7185"/>
+  <path d="M470 745C510 698 578 666 649 666C688 666 728 675 760 692L720 900H440L470 745Z" fill="#020617" fill-opacity="0.6"/>
+  <path d="M430 300H770L820 380H380L430 300Z" fill="#E2E8F0" fill-opacity="0.5"/>
+</svg>
